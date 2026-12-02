@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -588,6 +587,50 @@
                 </div>
             </div>
 
+            <!-- GRAPH HEADING -->
+            <h2 class="page-heading view-section"
+                data-view-section="dashboard">
+                Performance Analysis Graphs
+            </h2>
+
+            <!-- FIVE GRAPHS -->
+            <div class="chart-container">
+
+                <div class="chart-box view-section"
+                     data-view-section="dashboard">
+                    <h3>1. Learning Method vs Average Scores</h3>
+                    <canvas id="methodCanvas"></canvas>
+                </div>
+
+                <div class="chart-box view-section"
+                     data-view-section="dashboard">
+                    <h3>2. Learning Method vs Score Difference</h3>
+                    <canvas id="studentCanvas"></canvas>
+                </div>
+
+                <div class="chart-box view-section"
+                     data-view-section="studyChart"
+                     id="studyChart">
+                    <h3>3. Study Time vs Test Performance</h3>
+                    <canvas id="studyCanvas"></canvas>
+                </div>
+
+                <div class="chart-box view-section"
+                     data-view-section="confidenceChart"
+                     id="confidenceChart">
+                    <h3>4. Confidence Level vs Test Score</h3>
+                    <canvas id="confidenceCanvas"></canvas>
+                </div>
+
+                <div class="chart-box view-section"
+                     data-view-section="retentionChart"
+                     id="retentionChart">
+                    <h3>5. Knowledge Retention by Learning Method</h3>
+                    <canvas id="retentionCanvas"></canvas>
+                </div>
+
+            </div>
+
             <!-- STUDENT DETAILS TABLE -->
             <div class="details-box view-section"
                  data-view-section="student-details"
@@ -612,50 +655,6 @@
                     </tr>
                     {% endfor %}
                 </table>
-
-            </div>
-
-            <!-- GRAPH HEADING -->
-            <h2 class="page-heading view-section"
-                data-view-section="dashboard">
-                Performance Analysis Graphs
-            </h2>
-
-            <!-- FIVE GRAPHS -->
-            <div class="chart-container">
-
-                <div class="chart-box view-section"
-                     data-view-section="dashboard">
-                    <h3>1. Learning Method vs Average Scores</h3>
-                    <canvas id="methodCanvas"></canvas>
-                </div>
-
-                <div class="chart-box view-section"
-                     data-view-section="dashboard">
-                    <h3>2. Immediate Score vs Delayed Score</h3>
-                    <canvas id="studentCanvas"></canvas>
-                </div>
-
-                <div class="chart-box view-section"
-                     data-view-section="studyChart"
-                     id="studyChart">
-                    <h3>3. Study Time vs Test Performance</h3>
-                    <canvas id="studyCanvas"></canvas>
-                </div>
-
-                <div class="chart-box view-section"
-                     data-view-section="confidenceChart"
-                     id="confidenceChart">
-                    <h3>4. Confidence Level vs Test Score</h3>
-                    <canvas id="confidenceCanvas"></canvas>
-                </div>
-
-                <div class="chart-box view-section"
-                     data-view-section="retentionChart"
-                     id="retentionChart">
-                    <h3>5. Knowledge Retention by Learning Method</h3>
-                    <canvas id="retentionCanvas"></canvas>
-                </div>
 
             </div>
 
@@ -692,7 +691,9 @@
                 const confidenceLabels = JSON.parse(chartData.dataset.confidenceLabels || "[]");
                 const confidenceScores = JSON.parse(chartData.dataset.confidenceScores || "[]");
 
+
                 // GRAPH 1: LEARNING METHOD VS SCORES
+
                 new Chart(document.getElementById("methodCanvas"), {
                     type: "bar",
                     data: {
@@ -721,36 +722,54 @@
                     }
                 });
 
-                // GRAPH 2: IMMEDIATE VS DELAYED SCORES
+
+                // GRAPH 2: LEARNING METHOD VS SCORE DIFFERENCE
+
+                const scoreDifference = immediateAverages.map((score, index) => {
+                    return score - delayedAverages[index];
+                });
+
                 new Chart(document.getElementById("studentCanvas"), {
                     type: "bar",
                     data: {
-                        labels: studentLabels,
+                        labels: methodLabels,
                         datasets: [
                             {
-                                label: "Immediate Score",
-                                data: studentImmediate,
-                                backgroundColor: "#673ab7"
-                            },
-                            {
-                                label: "Delayed Score",
-                                data: studentDelayed,
-                                backgroundColor: "#ff9800"
+                                label: "Score Decrease",
+                                data: scoreDifference,
+                                backgroundColor: "#ff9800",
+                                borderRadius: 6
                             }
                         ]
                     },
                     options: {
                         responsive: true,
+                        plugins: {
+                            legend: {
+                                display: true
+                            }
+                        },
                         scales: {
                             y: {
                                 beginAtZero: true,
-                                max: 100
+                                title: {
+                                    display: true,
+                                    text: "Score Decrease (Marks)"
+                                }
+                            },
+                            x: {
+                                title: {
+                                    display: true,
+                                    text: "Learning Method"
+                                }
                             }
                         }
                     }
                 });
 
+
                 // GRAPH 3: STUDY TIME VS PERFORMANCE
+
                 new Chart(document.getElementById("studyCanvas"), {
                     type: "scatter",
                     data: {
@@ -784,7 +803,9 @@
                     }
                 });
 
+
                 // GRAPH 4: CONFIDENCE VS PERFORMANCE
+
                 new Chart(document.getElementById("confidenceCanvas"), {
                     type: "bar",
                     data: {
@@ -806,7 +827,9 @@
                     }
                 });
 
+
                 // GRAPH 5: KNOWLEDGE RETENTION
+
                 new Chart(document.getElementById("retentionCanvas"), {
                     type: "bar",
                     data: {
@@ -826,6 +849,7 @@
                         }
                     }
                 });
+
             </script>
 
         {% elif not not_found %}
