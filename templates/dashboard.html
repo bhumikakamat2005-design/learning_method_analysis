@@ -59,6 +59,13 @@
             background: #8b5bd1;
         }
 
+        .sidebar a.logout-link {
+            margin-top: 28px;
+            border-top: 1px solid #ffffff40;
+            border-radius: 0 0 8px 8px;
+            padding-top: 18px;
+        }
+
         .main {
             margin-left: 245px;
             padding: 25px;
@@ -382,6 +389,10 @@
         <a href="#recommendation"
            onclick="showDashboardSection('recommendation', this); return false;">
             ✦ Recommendation
+        </a>
+
+        <a href="{{ url_for('logout') }}" class="logout-link">
+            🚪 Logout
         </a>
 
     </aside>
