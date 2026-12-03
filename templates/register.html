@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(135deg, #32106f, #673ab7);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .register-box {
+            background: white;
+            padding: 35px;
+            width: 320px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #673ab7;
+        }
+
+        input {
+            width: 90%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #673ab7;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        a {
+            color: #673ab7;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="register-box">
+        <h2>Student Registration</h2>
+
+        <form action="/register" method="POST">
+
+            <input type="text" name="student_id"
+                   placeholder="Enter Student ID" required>
+
+            <input type="text" name="username"
+                   placeholder="Create Username" required>
+
+            <input type="password" name="password"
+                   placeholder="Create Password" required>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <p>Already have an account?
+            <a href="/login">Login</a>
+        </p>
+    </div>
+</body>
+</html>
