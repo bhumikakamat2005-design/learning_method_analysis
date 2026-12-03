@@ -1,0 +1,101 @@
+Student ID,Concept,Learning Method,Study Time,Confidence,Immediate Score,Delayed Score,Retention,Score Difference
+S001,DBMS,Video Learning,32,3,66,61,92.42,-5
+S001,DBMS,Practice/Quiz,41,4,83,76,91.57,-7
+S001,C Language,Notes,43,4,79,69,87.34,-10
+S001,C Language,Video Learning,52,5,96,84,87.5,-12
+S002,Python,Notes,39,4,77,69,89.61,-8
+S002,Python,Video Learning,48,5,94,84,89.36,-10
+S002,C++,Practice/Quiz,50,5,90,77,85.56,-13
+S002,C++,AI-Assisted Learning,59,2,63,61,96.83,-2
+S003,C Language,Practice/Quiz,46,5,88,77,87.5,-11
+S003,C Language,AI-Assisted Learning,55,2,61,48,78.69,-13
+S003,Java,Notes,57,2,57,54,94.74,-3
+S003,Java,Practice/Quiz,66,3,74,69,93.24,-5
+S004,C++,Notes,53,2,55,41,74.55,-14
+S004,C++,Practice/Quiz,62,3,72,69,95.83,-3
+S004,AIML,Video Learning,64,3,68,62,91.18,-6
+S004,AIML,AI-Assisted Learning,73,4,85,77,90.59,-8
+S005,Java,Video Learning,60,3,66,62,93.94,-4
+S005,Java,AI-Assisted Learning,69,4,83,77,92.77,-6
+S005,DBMS,Notes,71,4,79,70,88.61,-9
+S005,DBMS,AI-Assisted Learning,80,5,96,85,88.54,-11
+S006,AIML,Notes,67,4,77,70,90.91,-7
+S006,AIML,AI-Assisted Learning,76,5,94,85,90.43,-9
+S006,Python,Video Learning,78,5,90,78,86.67,-12
+S006,Python,Practice/Quiz,31,2,63,49,77.78,-14
+S007,DBMS,Video Learning,74,5,88,78,88.64,-10
+S007,DBMS,Practice/Quiz,27,2,61,49,80.33,-12
+S007,C Language,Notes,29,2,57,55,96.49,-2
+S007,C Language,Video Learning,38,3,74,70,94.59,-4
+S008,Python,Notes,25,2,55,42,76.36,-13
+S008,Python,Video Learning,34,3,72,70,97.22,-2
+S008,C++,Practice/Quiz,36,3,68,63,92.65,-5
+S008,C++,AI-Assisted Learning,45,4,85,78,91.76,-7
+S009,C Language,Practice/Quiz,32,3,66,63,95.45,-3
+S009,C Language,AI-Assisted Learning,41,4,83,78,93.98,-5
+S009,Java,Notes,43,4,79,71,89.87,-8
+S009,Java,Practice/Quiz,52,5,96,86,89.58,-10
+S010,C++,Notes,39,4,77,71,92.21,-6
+S010,C++,Practice/Quiz,48,5,94,86,91.49,-8
+S010,AIML,Video Learning,50,5,90,79,87.78,-11
+S010,AIML,AI-Assisted Learning,59,2,63,50,79.37,-13
+S011,Java,Video Learning,46,5,88,79,89.77,-9
+S011,Java,AI-Assisted Learning,55,2,61,50,81.97,-11
+S011,DBMS,Notes,57,2,57,43,75.44,-14
+S011,DBMS,AI-Assisted Learning,66,3,74,71,95.95,-3
+S012,AIML,Notes,53,2,55,43,78.18,-12
+S012,AIML,AI-Assisted Learning,62,3,72,58,80.56,-14
+S012,Python,Video Learning,64,3,68,64,94.12,-4
+S012,Python,Practice/Quiz,73,4,85,79,92.94,-6
+S013,DBMS,Video Learning,60,3,66,64,96.97,-2
+S013,DBMS,Practice/Quiz,69,4,83,79,95.18,-4
+S013,C Language,Notes,71,4,79,72,91.14,-7
+S013,C Language,Video Learning,80,5,96,87,90.62,-9
+S014,Python,Notes,67,4,77,72,93.51,-5
+S014,Python,Video Learning,76,5,94,87,92.55,-7
+S014,C++,Practice/Quiz,78,5,90,80,88.89,-10
+S014,C++,AI-Assisted Learning,31,2,63,51,80.95,-12
+S015,C Language,Practice/Quiz,74,5,88,80,90.91,-8
+S015,C Language,AI-Assisted Learning,27,2,61,51,83.61,-10
+S015,Java,Notes,29,2,57,44,77.19,-13
+S015,Java,Practice/Quiz,38,3,74,72,97.3,-2
+S016,C++,Notes,25,2,55,44,80.0,-11
+S016,C++,Practice/Quiz,34,3,72,59,81.94,-13
+S016,AIML,Video Learning,36,3,68,65,95.59,-3
+S016,AIML,AI-Assisted Learning,45,4,85,80,94.12,-5
+S017,Java,Video Learning,32,3,66,52,78.79,-14
+S017,Java,AI-Assisted Learning,41,4,83,80,96.39,-3
+S017,DBMS,Notes,43,4,79,73,92.41,-6
+S017,DBMS,AI-Assisted Learning,52,5,96,88,91.67,-8
+S018,AIML,Notes,39,4,77,73,94.81,-4
+S018,AIML,AI-Assisted Learning,48,5,94,88,93.62,-6
+S018,Python,Video Learning,50,5,90,81,90.0,-9
+S018,Python,Practice/Quiz,59,2,63,52,82.54,-11
+S019,DBMS,Video Learning,46,5,88,81,92.05,-7
+S019,DBMS,Practice/Quiz,55,2,61,52,85.25,-9
+S019,C Language,Notes,57,2,57,45,78.95,-12
+S019,C Language,Video Learning,66,3,74,60,81.08,-14
+S020,Python,Notes,53,2,55,45,81.82,-10
+S020,Python,Video Learning,62,3,72,60,83.33,-12
+S020,C++,Practice/Quiz,64,3,68,66,97.06,-2
+S020,C++,AI-Assisted Learning,73,4,85,81,95.29,-4
+S021,C Language,Practice/Quiz,60,3,66,53,80.3,-13
+S021,C Language,AI-Assisted Learning,69,4,83,81,97.59,-2
+S021,Java,Notes,71,4,79,74,93.67,-5
+S021,Java,Practice/Quiz,80,5,96,89,92.71,-7
+S022,C++,Notes,67,4,77,74,96.1,-3
+S022,C++,Practice/Quiz,76,5,94,89,94.68,-5
+S022,AIML,Video Learning,78,5,90,82,91.11,-8
+S022,AIML,AI-Assisted Learning,31,2,63,53,84.13,-10
+S023,Java,Video Learning,74,5,88,82,93.18,-6
+S023,Java,AI-Assisted Learning,27,2,61,53,86.89,-8
+S023,DBMS,Notes,29,2,57,46,80.7,-11
+S023,DBMS,AI-Assisted Learning,38,3,74,61,82.43,-13
+S024,AIML,Notes,25,2,55,46,83.64,-9
+S024,AIML,AI-Assisted Learning,34,3,72,61,84.72,-11
+S024,Python,Video Learning,36,3,68,54,79.41,-14
+S024,Python,Practice/Quiz,45,4,85,82,96.47,-3
+S025,DBMS,Video Learning,32,3,66,54,81.82,-12
+S025,DBMS,Practice/Quiz,41,4,83,69,83.13,-14
+S025,C Language,Notes,43,4,79,75,94.94,-4
+S025,C Language,Video Learning,52,5,96,90,93.75,-6

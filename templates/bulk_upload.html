@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bulk Upload Student Data</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f5f0ff;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .upload-box {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 450px;
+            margin: auto;
+            box-shadow: 0 4px 12px #ccc;
+        }
+
+        button {
+            background: #673ab7;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="upload-box">
+        <h2>Bulk Upload Student Data</h2>
+
+        <p>Select your CSV file containing student learning records.</p>
+
+        <form action="/bulk_upload" method="POST"
+              enctype="multipart/form-data">
+
+            <input type="file" name="csv_file"
+                   accept=".csv" required>
+
+            <br><br>
+
+            <button type="submit">Upload CSV</button>
+        </form>
+    </div>
+
+</body>
+</html>

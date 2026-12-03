@@ -68,6 +68,35 @@
             white-space: nowrap;
         }
 
+        /* NAVIGATION BUTTONS */
+
+        .navigation {
+           display: flex;
+           justify-content: center;
+           align-items: center;
+           flex-wrap: wrap;
+           gap: 15px;
+           margin-top: 0;
+           margin-bottom: 22px;
+
+        }
+
+        .navigation a {
+            display: inline-block;
+            padding: 13px 20px;
+            background: #5932a9;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .navigation a:hover {
+            background: #7b55c5;
+            transform: translateY(-2px);
+        }
+
         /* TABLE CONTAINER */
 
         .table-container {
@@ -190,30 +219,7 @@
             vertical-align: middle;
         }
 
-        /* NAVIGATION BUTTONS */
-
-        .navigation {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-top: 22px;
-        }
-
-        .navigation a {
-            display: inline-block;
-            padding: 13px 20px;
-            background: #5932a9;
-            color: white;
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: bold;
-            transition: 0.3s;
-        }
-
-        .navigation a:hover {
-            background: #7b55c5;
-            transform: translateY(-2px);
-        }
+        /* EMPTY MESSAGE */
 
         .empty-message {
             background: white;
@@ -223,6 +229,8 @@
             color: #54269a;
             font-size: 17px;
         }
+
+        /* MOBILE RESPONSIVENESS */
 
         @media (max-width: 768px) {
             body {
@@ -267,6 +275,18 @@
             <span class="cap">🎓</span>
             <h1>Student Learning Data</h1>
         </div>
+
+    </div>
+
+    <!-- NAVIGATION BUTTONS -->
+
+    <div class="navigation">
+
+        <a href="{{ url_for('home') }}">Home</a>
+
+        <a href="{{ url_for('analysis') }}">Analysis</a>
+
+        <a href="{{ url_for('dashboard') }}">Dashboard</a>
 
     </div>
 
@@ -372,18 +392,6 @@
     </div>
 
     {% endif %}
-
-    <!-- NAVIGATION -->
-
-    <div class="navigation">
-
-        <a href="{{ url_for('home') }}">Home</a>
-
-        <a href="{{ url_for('analysis') }}">Analysis</a>
-
-        <a href="{{ url_for('dashboard') }}">Dashboard</a>
-
-    </div>
 
 </div>
 
